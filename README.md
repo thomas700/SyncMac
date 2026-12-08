@@ -22,6 +22,22 @@ Quand `Tache installee.` s'affiche, c'est fini. Le script travaille ensuite tout
 
 Pour seulement essayer, sans rien installer : `1-Lancer-une-fois.cmd`.
 
+### Depuis PowerShell
+
+Ouvrez PowerShell **en administrateur** (clic droit sur Démarrer, **Terminal (administrateur)**), allez dans le dossier extrait avec `cd`, puis lancez l'une de ces commandes :
+
+Lancer une fois :
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Sync-DockMac.ps1
+```
+
+Installer la tâche automatique :
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Sync-DockMac.ps1 -Install
+```
+
 ## Ça ne marche pas ?
 
 - Un seul câble réseau : sur la station **ou** sur le PC, pas les deux.
